@@ -1,0 +1,15 @@
+{
+  "name": "lucian-statusline",
+  "version": "1.0.0",
+  "description": "44 statuslines for Claude Code that show your 5-hour and weekly limits, a forecast, and your context",
+  "keywords": ["claude-code", "statusline", "claude", "terminal", "cli"],
+  "homepage": "https://lucianlabs.dev/statusline/",
+  "repository": { "type": "git", "url": "git+https://github.com/Seokwoooo/lucian-statusline.git" },
+  "license": "MIT",
+  "author": "Seokwoooo",
+  "type": "commonjs",
+  "bin": { "lucian-statusline": "bin/cli.js" },
+  "files": ["bin", "lib"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" }
+}
