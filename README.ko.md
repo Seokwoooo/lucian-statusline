@@ -17,18 +17,20 @@
 [갤러리](https://lucianlabs.dev/statusline/)나 [아래 목록](#디자인)에서 번호를 고른 뒤 실행하세요.
 
 ```bash
-npx github:Seokwoooo/lucian-statusline 2
+npx lucian-statusline 2
 ```
 
 몇 초 안에 Claude Code에 나타납니다. 다른 번호로 다시 실행하면 바뀝니다.
 
 ```bash
-npx github:Seokwoooo/lucian-statusline preview       # 44가지를 내 터미널에 그려 보기
-npx github:Seokwoooo/lucian-statusline preview 23 --state out
-npx github:Seokwoooo/lucian-statusline uninstall     # 원래 쓰던 statusline으로 되돌리기
+npx lucian-statusline preview       # 44가지를 내 터미널에 그려 보기
+npx lucian-statusline preview 23 --state out
+npx lucian-statusline uninstall     # 원래 쓰던 statusline으로 되돌리기
 ```
 
 한국어와 영어로 나옵니다. 시스템 언어를 따르고, `--lang ko`나 `--lang en`으로 정할 수도 있습니다.
+
+처음에 알려 드린 `npx github:Seokwoooo/lucian-statusline 2`도 npm 11 이하에서는 그대로 됩니다. npm 12부터는 GitHub에서 바로 설치하는 것을 기본으로 막으므로 위 명령을 쓰세요.
 
 **필요한 것:** Node.js 18 이상, git, 24비트 색을 지원하는 터미널. 한도 값은 Claude Code가 Claude 구독 계정에 알려 주는 값을 씁니다. 값이 없으면 그 자리에 `--`가 나옵니다.
 

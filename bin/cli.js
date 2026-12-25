@@ -67,7 +67,7 @@ function install(key) {
   preview(d.no);
   console.log(t(`Installed #${d.no} ${d.name}. It shows up in Claude Code within a few seconds; if not, open a new session.`,
     `#${d.no} ${d.name}(${d.ko})을 설치했습니다. Claude Code에 몇 초 안에 나타납니다. 안 보이면 새 세션을 여세요.`));
-  console.log(t('To undo: npx github:Seokwoooo/lucian-statusline uninstall', '되돌리기: npx github:Seokwoooo/lucian-statusline uninstall'));
+  console.log(t('To undo: npx lucian-statusline uninstall', '되돌리기: npx lucian-statusline uninstall'));
 }
 
 function uninstall() {
@@ -86,9 +86,9 @@ function help() {
   console.log(`Lucian Statusline: ${t(`${DESIGNS.length} statuslines for Claude Code`, `Claude Code 상태 줄 ${DESIGNS.length}가지`)}
 https://lucianlabs.dev${t('/en', '')}/statusline/
 
-  npx github:Seokwoooo/lucian-statusline ${t('<number>         install a design', '<번호>           디자인 설치')}
-  npx github:Seokwoooo/lucian-statusline preview ${t('[number]  draw it in this terminal', '[번호]    이 터미널에서 미리 보기')}
-  npx github:Seokwoooo/lucian-statusline uninstall ${t('       go back to what you had', '       이전 상태로 되돌리기')}
+  npx lucian-statusline ${t('<number>         install a design', '<번호>           디자인 설치')}
+  npx lucian-statusline preview ${t('[number]  draw it in this terminal', '[번호]    이 터미널에서 미리 보기')}
+  npx lucian-statusline uninstall ${t('       go back to what you had', '       이전 상태로 되돌리기')}
 
   --lang en|ko                    ${t('language of the statusline', 'statusline 언어')}
   --state ${STATES.join('|')}    ${t('sample data for preview', '미리 보기에 쓸 상황')}

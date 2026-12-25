@@ -1,6 +1,6 @@
 {
   "name": "lucian-statusline",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "44 statuslines for Claude Code that show your 5-hour and weekly limits, a forecast, and your context",
   "keywords": ["claude-code", "statusline", "claude", "terminal", "cli"],
   "homepage": "https://lucianlabs.dev/statusline/",

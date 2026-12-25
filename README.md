@@ -17,18 +17,20 @@ English · [한국어](README.ko.md) · [Live gallery](https://lucianlabs.dev/en
 Pick a number from the [gallery](https://lucianlabs.dev/en/statusline/) or from the [list below](#designs), then:
 
 ```bash
-npx github:Seokwoooo/lucian-statusline 2
+npx lucian-statusline 2
 ```
 
 It appears in Claude Code within a few seconds. Run it again with another number to switch.
 
 ```bash
-npx github:Seokwoooo/lucian-statusline preview       # draw all 44 in your own terminal
-npx github:Seokwoooo/lucian-statusline preview 23 --state out
-npx github:Seokwoooo/lucian-statusline uninstall     # go back to the statusline you had
+npx lucian-statusline preview       # draw all 44 in your own terminal
+npx lucian-statusline preview 23 --state out
+npx lucian-statusline uninstall     # go back to the statusline you had
 ```
 
 The statusline speaks English or Korean. It follows your system language; `--lang en` or `--lang ko` sets it.
+
+The earlier command, `npx github:Seokwoooo/lucian-statusline 2`, still works with npm 11 or older. npm 12 blocks installs from GitHub by default, so use the one above.
 
 **You need** Node.js 18 or later, git, and a terminal with 24-bit colour. The limits come from Claude Code itself, which reports them for Claude subscriptions. Without them those fields show `--`.
 
